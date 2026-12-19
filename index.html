@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZUDIO — Fortune Tower, Sambalpur | Fashion, Ethnic, Footwear &amp; Beauty</title>
+  <meta name="description" content="Shop the latest AW'26 collection at Zudio Fortune Tower, Modipara Square, Sambalpur. Affordable menswear, womenswear, ethnic wear, kids wear, footwear &amp; beauty starting at ₹99." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Minimal Architectural Background Texture -->
+  <div class="page-bg-canvas" aria-hidden="true"></div>
+
+  <!-- Top Store Info Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-left">
+        <span class="status-pill" id="liveStoreStatus">
+          <span class="status-dot"></span>
+          <span id="statusText">Open Today · 11:00 AM – 9:00 PM</span>
+        </span>
+        <span class="divider-dot">·</span>
+        <span>Fortune Tower, Near Modipara Square, Sambalpur 768002</span>
+      </div>
+      <div class="top-bar-right">
+        <a href="tel:+917718855174" class="top-link">Call: 077188 55174</a>
+        <span class="divider-dot">·</span>
+        <a href="#visit-store" class="top-link">Get Directions</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Minimal Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Zudio Sambalpur Home">
+        <span class="brand-wordmark">zudio</span>
+        <span class="brand-sub">SAMBALPUR · FORTUNE TOWER</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#catalog" class="nav-link" data-nav-cat="all">Shop All</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="womenswear">Womenswear</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="menswear">Menswear</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="ethnic">Ethnic</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="kids">Kids</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="footwear">Footwear</a>
+        <a href="#catalog" class="nav-link" data-nav-cat="beauty">Beauty</a>
+        <a href="#store-gallery" class="nav-link">Store Photos</a>
+        <a href="#visit-store" class="nav-link">Map &amp; Hours</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="search" id="searchInput" placeholder="Search kurtas, denim, ₹99..." aria-label="Search products" />
+        </div>
+
+        <button class="bag-btn" id="openBagBtn" aria-label="Open Shopping Bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="bag-label">Bag</span>
+          <span class="bag-count" id="bagCount">0</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Nav -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="all">Shop All</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="womenswear">Womenswear</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="menswear">Menswear</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="ethnic">Ethnic Wear</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="kids">Kids Wear</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="footwear">Footwear</a>
+      <a href="#catalog" class="mobile-nav-link" data-nav-cat="beauty">Beauty &amp; Accessories</a>
+      <a href="#store-gallery" class="mobile-nav-link">Store Photos</a>
+      <a href="#visit-store" class="mobile-nav-link">Map &amp; Hours</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section with Clear & Minimal Real Store Backdrop -->
+    <section class="hero">
+      <div class="hero-backdrop">
+        <img src="assets/images/store-5.jpg" alt="Zudio Fortune Tower Sambalpur illuminated storefront" class="hero-bg-img" />
+        <div class="hero-bg-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-card">
+          <div class="hero-badges">
+            <span class="rating-badge">★ 4.1 <small>(458 Google Reviews)</small></span>
+            <span class="season-badge">AW'26 COLLECTION</span>
+          </div>
+          <h1>Everyday Fashion.<br />Sambalpur’s Style Hub.</h1>
+          <p class="hero-subtitle">
+            Discover fresh menswear, womenswear, ethnic wear, kids fashion, footwear &amp; beauty at Zudio — Fortune Tower, Modipara. Browse online, reserve for 2-hour store pickup, or order across Sambalpur.
+          </p>
+          <div class="hero-ctas">
+            <a href="#catalog" class="btn btn-primary">Shop Collection</a>
+            <a href="#visit-store" class="btn btn-outline">Visit Store &amp; Map</a>
+          </div>
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>₹99+</strong>
+              <span>Beauty &amp; Tees</span>
+            </div>
+            <div class="highlight-item">
+              <strong>₹299+</strong>
+              <span>Ethnic Kurtas</span>
+            </div>
+            <div class="highlight-item">
+              <strong>11 AM – 9 PM</strong>
+              <span>Open All 7 Days</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-frame main-frame">
+            <img src="assets/images/store-1.jpg" alt="Zudio Fortune Tower daytime facade in Sambalpur" />
+            <div class="frame-caption">
+              <span>Google Maps Photo</span>
+              <strong>Fortune Tower, Modipara</strong>
+            </div>
+          </div>
+          <div class="showcase-mini-grid">
+            <div class="showcase-frame mini-frame">
+              <img src="assets/images/store-4.jpg" alt="Zudio Sambalpur Womenswear and Denim Floor" />
+              <div class="frame-caption"><span>Womenswear Floor</span></div>
+            </div>
+            <div class="showcase-frame mini-frame">
+              <img src="assets/images/store-3.jpg" alt="Zudio Sambalpur Beauty and Accessories Bar" />
+              <div class="frame-caption"><span>Beauty Bar · ₹99+</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Quick Strip -->
+    <section class="category-strip">
+      <div class="container">
+        <div class="strip-grid">
+          <button class="strip-card" data-cat-jump="womenswear">
+            <img src="assets/images/prod-women-top.jpg" alt="Womenswear" />
+            <div>
+              <strong>Womenswear</strong>
+              <span>Starting ₹399</span>
+            </div>
+          </button>
+          <button class="strip-card" data-cat-jump="menswear">
+            <img src="assets/images/prod-men-shirt.jpg" alt="Menswear" />
+            <div>
+              <strong>Menswear</strong>
+              <span>Starting ₹199</span>
+            </div>
+          </button>
+          <button class="strip-card" data-cat-jump="ethnic">
+            <img src="assets/images/prod-ethnic-kurta.jpg" alt="Ethnic Wear" />
+            <div>
+              <strong>Ethnic Wear</strong>
+              <span>Starting ₹299</span>
+            </div>
+          </button>
+          <button class="strip-card" data-cat-jump="kids">
+            <img src="assets/images/prod-kids-wear.jpg" alt="Kids Wear" />
+            <div>
+              <strong>Kids Wear</strong>
+              <span>Starting ₹199</span>
+            </div>
+          </button>
+          <button class="strip-card" data-cat-jump="footwear">
+            <img src="assets/images/prod-footwear.jpg" alt="Footwear" />
+            <div>
+              <strong>Footwear</strong>
+              <span>Starting ₹299</span>
+            </div>
+          </button>
+          <button class="strip-card" data-cat-jump="beauty">
+            <img src="assets/images/prod-beauty.jpg" alt="Beauty" />
+            <div>
+              <strong>Beauty</strong>
+              <span>Starting ₹99</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Public Shopping Catalog -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">SHOP ONLINE · FORTUNE TOWER SAMBALPUR</span>
+            <h2>Latest Drops &amp; Bestsellers</h2>
+          </div>
+          <div class="catalog-controls">
+            <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filter by category">
+              <button class="pill active" data-filter="all">All</button>
+              <button class="pill" data-filter="womenswear">Womenswear</button>
+              <button class="pill" data-filter="menswear">Menswear</button>
+              <button class="pill" data-filter="ethnic">Ethnic</button>
+              <button class="pill" data-filter="kids">Kids</button>
+              <button class="pill" data-filter="footwear">Footwear</button>
+              <button class="pill" data-filter="beauty">Beauty</button>
+            </div>
+            <select id="sortSelect" class="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="low-high">Price: Low to High</option>
+              <option value="high-low">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="resultsCount">Showing 12 items</span>
+          <button class="clear-filters-btn" id="clearFiltersBtn" hidden>Clear filters</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Google Maps Store Photos Gallery -->
+    <section class="gallery-section" id="store-gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">REAL STORE PHOTOS · GOOGLE MAPS</span>
+            <h2>Inside Zudio — Fortune Tower, Sambalpur</h2>
+          </div>
+          <a href="https://www.google.com/maps/place/Zudio+-+Fortune+Tower,+Sambalpur/@21.4712004,83.9692716,17z/data=!4m6!3m5!1s0x3a2117000712fd71:0xeaf3ec84cde8f90!8m2!3d21.4711673!4d83.9692311" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+            View on Google Maps ↗
+          </a>
+        </div>
+
+        <div class="bento-gallery">
+          <figure class="gallery-card wide" data-lightbox="assets/images/store-5.jpg" data-caption="Zudio Fortune Tower, Sambalpur — Evening Exterior">
+            <img src="assets/images/store-5.jpg" alt="Zudio Fortune Tower evening exterior" loading="lazy" />
+            <figcaption>
+              <strong>Storefront Exterior</strong>
+              <span>3-Floor Flagship · Modipara Square</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" data-lightbox="assets/images/store-7.jpg" data-caption="Billing Counter &amp; Menswear Section — Zudio Sambalpur">
+            <img src="assets/images/store-7.jpg" alt="Zudio Sambalpur billing counter and menswear" loading="lazy" />
+            <figcaption>
+              <strong>Express Checkout &amp; Menswear</strong>
+              <span>Fast multi-counter billing</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" data-lightbox="assets/images/store-3.jpg" data-caption="Zudio Beauty &amp; Accessories Bar — Starting ₹99">
+            <img src="assets/images/store-3.jpg" alt="Zudio Sambalpur beauty and accessories bar" loading="lazy" />
+            <figcaption>
+              <strong>Beauty &amp; Accessories</strong>
+              <span>Lipsticks, fragrances &amp; everyday essentials</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" data-lightbox="assets/images/store-4.jpg" data-caption="Womenswear Floor &amp; Tops — ₹399 to ₹899">
+            <img src="assets/images/store-4.jpg" alt="Zudio Sambalpur womenswear racks" loading="lazy" />
+            <figcaption>
+              <strong>Womenswear Floor</strong>
+              <span>Tops, dresses &amp; seasonal drops</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" data-lightbox="assets/images/store-6.jpg" data-caption="The Denim Edit — Relaxed &amp; Wide-Leg Fits">
+            <img src="assets/images/store-6.jpg" alt="Zudio Sambalpur The Denim Edit section" loading="lazy" />
+            <figcaption>
+              <strong>The Denim Edit</strong>
+              <span>Wide-leg, relaxed &amp; classic fits</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" data-lightbox="assets/images/store-1.jpg" data-caption="Fortune Tower Glass Facade — Daytime View">
+            <img src="assets/images/store-1.jpg" alt="Zudio Fortune Tower daytime facade" loading="lazy" />
+            <figcaption>
+              <strong>Daytime Facade</strong>
+              <span>Near Modipara Square, Sambalpur</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & Popular Times -->
+    <section class="reviews-section" id="reviews">
+      <div class="container reviews-grid">
+        <div class="reviews-summary">
+          <span class="eyebrow">CUSTOMER LOVE · VERIFIED LISTINGS</span>
+          <h2>4.1 ★ Rated by Sambalpur Shoppers</h2>
+          <p class="reviews-lead">
+            458+ Google Reviews &amp; 455+ Justdial ratings praise our affordable pricing, quality clothing, friendly staff, and pleasant shopping atmosphere.
+          </p>
+
+          <div class="review-cards">
+            <blockquote class="review-card">
+              <div class="stars">★★★★★</div>
+              <p>“Staff are very polite and friendly, affordable price and good quality of products.”</p>
+              <footer>— Google Maps Reviewer</footer>
+            </blockquote>
+            <blockquote class="review-card">
+              <div class="stars">★★★★★</div>
+              <p>“Customer friendly atmosphere with good collection of dresses for men n women.”</p>
+              <footer>— Google Maps Reviewer</footer>
+            </blockquote>
+            <blockquote class="review-card">
+              <div class="stars">★★★★☆</div>
+              <p>“Excellent variety across womenswear, casuals, and beauty. Great value in Sambalpur.”</p>
+              <footer>— Google Maps Reviewer</footer>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="popular-times-card">
+          <div class="pt-header">
+            <div>
+              <span class="eyebrow">PLAN YOUR VISIT</span>
+              <h3>Popular Times</h3>
+            </div>
+            <span class="live-pill">Live: Not too busy</span>
+          </div>
+          <p class="pt-note">Customers typically spend <strong>15–45 min</strong> here. Open daily 11:00 AM – 9:00 PM.</p>
+
+          <div class="pt-bars" aria-label="Popular times hourly chart">
+            <div class="pt-col"><div class="pt-bar" style="height:28%"></div><span>11a</span></div>
+            <div class="pt-col"><div class="pt-bar" style="height:42%"></div><span>12p</span></div>
+            <div class="pt-col"><div class="pt-bar" style="height:50%"></div><span>1p</span></div>
+            <div class="pt-col"><div class="pt-bar" style="height:45%"></div><span>2p</span></div>
+            <div class="pt-col"><div class="pt-bar" style="height:52%"></div><span>3p</span></div>
+            <div class="pt-col"><div class="pt-bar" style="height:64%"></div><span>4p</span></div>
+            <div class="pt-col"><div class="pt-bar" style="height:78%"></div><span>5p</span></div>
+            <div class="pt-col"><div class="pt-bar peak" style="height:95%"></div><span>6p</span></div>
+            <div class="pt-col"><div class="pt-bar peak" style="height:100%"></div><span>7p</span></div>
+            <div class="pt-col"><div class="pt-bar" style="height:82%"></div><span>8p</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Google Map & Store Info -->
+    <section class="visit-section" id="visit-store">
+      <div class="container visit-grid">
+        <div class="store-details-card">
+          <span class="eyebrow">VISIT OUR STORE</span>
+          <h2>Zudio — Fortune Tower, Sambalpur</h2>
+
+          <ul class="info-list">
+            <li>
+              <span class="info-label">Address</span>
+              <strong>Fortune Tower, Chowk, near Modipara, Modipada, Sambalpur, Odisha 768002</strong>
+            </li>
+            <li>
+              <span class="info-label">Hours</span>
+              <strong>Open Daily · 11:00 AM – 9:00 PM</strong>
+            </li>
+            <li>
+              <span class="info-label">Phone</span>
+              <strong><a href="tel:+917718855174">077188 55174</a></strong>
+            </li>
+            <li>
+              <span class="info-label">Departments</span>
+              <strong>Menswear · Womenswear · Ethnic Wear · Kids Wear · Footwear · Beauty</strong>
+            </li>
+          </ul>
+
+          <div class="visit-actions">
+            <a href="https://www.google.com/maps/dir/?api=1&destination=21.4711673,83.9692311" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Get Directions on Google Maps
+            </a>
+            <a href="tel:+917718855174" class="btn btn-outline">Call Store</a>
+          </div>
+        </div>
+
+        <div class="map-frame-wrap">
+          <iframe
+            title="Zudio Fortune Tower Sambalpur Google Map"
+            src="https://maps.google.com/maps?q=21.4711673,83.9692311&z=17&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-wordmark">zudio</span>
+        <p class="footer-copy">Fortune Tower, Near Modipara Square, Sambalpur, Odisha 768002 · Open 11 AM – 9 PM</p>
+      </div>
+      <div class="footer-links">
+        <a href="#catalog">Shop Collection</a>
+        <a href="#store-gallery">Store Photos</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit-store">Google Map</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-over Shopping Bag Drawer -->
+  <div class="drawer-overlay" id="bagOverlay" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" aria-label="Shopping Bag" hidden>
+    <div class="bag-header">
+      <h3>Your Shopping Bag</h3>
+      <button class="icon-close" id="closeBagBtn" aria-label="Close Shopping Bag">&times;</button>
+    </div>
+
+    <div class="bag-items" id="bagItems">
+      <!-- Populated by app.js -->
+    </div>
+
+    <div class="bag-footer" id="bagFooter">
+      <div class="bag-summary-row">
+        <span>Subtotal</span>
+        <strong id="bagSubtotal">₹0</strong>
+      </div>
+      <p class="bag-note">Free 2-hour Store Pickup at Fortune Tower, Sambalpur or ₹49 local delivery.</p>
+      <button class="btn btn-primary btn-full" id="proceedCheckoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="quickViewOverlay" hidden>
+    <div class="modal-card quick-view-card" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+      <button class="icon-close modal-close" id="closeQvBtn" aria-label="Close Quick View">&times;</button>
+      <div class="qv-grid">
+        <div class="qv-img-wrap">
+          <img id="qvImg" src="" alt="" />
+        </div>
+        <div class="qv-body">
+          <span class="qv-cat" id="qvCat"></span>
+          <h3 id="qvTitle"></h3>
+          <div class="qv-price" id="qvPrice"></div>
+          <p class="qv-desc" id="qvDesc"></p>
+          <div class="qv-sizes">
+            <span class="size-label">Select Size</span>
+            <div class="size-pills" id="qvSizes"></div>
+          </div>
+          <button class="btn btn-primary btn-full" id="qvAddBtn">Add to Shopping Bag</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-overlay" id="checkoutOverlay" hidden>
+    <div class="modal-card checkout-card" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="icon-close modal-close" id="closeCheckoutBtn" aria-label="Close Checkout">&times;</button>
+      <div id="checkoutFormWrap">
+        <span class="eyebrow">ZUDIO FORTUNE TOWER · SAMBALPUR</span>
+        <h3 id="checkoutTitle">Complete Your Order</h3>
+        <form id="checkoutForm" class="checkout-form">
+          <div class="form-group">
+            <label for="custName">Full Name</label>
+            <input type="text" id="custName" required placeholder="e.g. Rahul Patel" />
+          </div>
+          <div class="form-group">
+            <label for="custPhone">Mobile Number</label>
+            <input type="tel" id="custPhone" required placeholder="10-digit mobile number" pattern="[0-9+\s-]{8,15}" />
+          </div>
+          <div class="form-group">
+            <label>Fulfillment Method</label>
+            <div class="radio-row">
+              <label class="radio-card">
+                <input type="radio" name="fulfillment" value="pickup" checked />
+                <span><strong>Store Pickup (Free)</strong><small>Ready in 2 hrs at Fortune Tower</small></span>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="fulfillment" value="delivery" />
+                <span><strong>Sambalpur Delivery (₹49)</strong><small>Same-day local delivery</small></span>
+              </label>
+            </div>
+          </div>
+          <div class="form-group" id="addressGroup" hidden>
+            <label for="custAddress">Sambalpur Delivery Address</label>
+            <textarea id="custAddress" rows="2" placeholder="House/Flat, Street, Locality, Sambalpur 768001/768002"></textarea>
+          </div>
+          <div class="checkout-total-bar">
+            <span>Total Payable</span>
+            <strong id="checkoutTotal">₹0</strong>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Order</button>
+        </form>
+      </div>
+      <div id="orderSuccessWrap" class="order-success" hidden>
+        <div class="success-icon">✓</div>
+        <h3>Order Confirmed!</h3>
+        <p id="orderSuccessMsg"></p>
+        <button class="btn btn-primary" id="doneOrderBtn">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Google Maps Store Photos -->
+  <div class="modal-overlay" id="lightboxOverlay" hidden>
+    <div class="lightbox-card">
+      <button class="icon-close modal-close" id="closeLightboxBtn" aria-label="Close Photo">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
